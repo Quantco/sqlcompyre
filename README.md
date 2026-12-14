@@ -56,9 +56,9 @@ pixi run test
 
 ### Running Tests Locally
 
-1. Make sure you have `msodbcsql18` installed, or install it [here](https://learn.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server)
+1. Make sure you have `msodbcsql18` installed. See the [Microsoft ODBC Driver download page](https://learn.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server).
 
-2. Make sure you have `Docker` installed, or install it [here](https://docs.docker.com/get-docker/)
+2. Make sure you have Docker installed. See the [Docker installation instructions](https://docs.docker.com/get-docker/).
 
 3. Create a local test database with the following command:
 
