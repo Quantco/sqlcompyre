@@ -84,6 +84,9 @@ python_version = "3.11"
 # module = ["my_module"]
 # ignore_missing_imports = true
 
+[tool.rumdl]
+disable = ["MD013"]
+
 [tool.tombi]
 schema.enabled = false
 
